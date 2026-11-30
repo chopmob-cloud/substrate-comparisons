@@ -553,3 +553,11 @@ before the door closes, with evidence anyone can reproduce.
 Apache License, Version 2.0. Copyright 2026 Christopher Hopley / AlgoVoi
 (chopmob-cloud). The reference substrate used by the demos is published as
 `algovoi-substrate` (PyPI) under the same license.
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
+- [`substrate-truth-x402-MPP-AP2-A2A`](https://github.com/chopmob-cloud/substrate-truth-x402-MPP-AP2-A2A): run-it-yourself provenance for the canonicalisation substrate
+- [`algovoi-jcs-conformance-vectors`](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors): the cross-language JCS conformance vector sets
+<!-- related:end -->
